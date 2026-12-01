@@ -8,7 +8,7 @@
 # ---------------------------------------------------------------------------
 # Build
 # ---------------------------------------------------------------------------
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 WORKDIR /build
 
 # npm ci needs only these two, and they change far less often than src/.
